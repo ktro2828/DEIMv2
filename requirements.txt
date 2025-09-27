@@ -6,3 +6,6 @@ tensorboard
 scipy
 calflops
 transformers
+onnx>=1.12.0
+onnxsim==0.4.36
+onnxruntim==1.23.0
